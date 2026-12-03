@@ -2,7 +2,7 @@
   <a href="https://github.com/mindaiworks/.github/blob/main/profile/README.en.md">English</a> ｜ 
   <a href="http://www.longreat.net">简体中文</a> ｜ 
   <a href="https://github.com/mindaiworks/Paper">📖 Mind AI📖</a>｜ 
-  <a href="https://github.com/mindaiworks/Ontypology">📖本形学　Ontypology</a>
+  <a href="https://github.com/mindaiworks/Ontypology">📖本形學　Ontypology</a>
 </p>
 <p align="center" float="left">
   <img alt="MindAI Logo" src="https://github.com/mindaiworks/.github/blob/main/logos/MindAI_Logo.png" />
@@ -50,12 +50,12 @@ LonGeat 願景<br>
 
 
 ## 聯絡資訊
-张长丰gamma@livemail.tw
+張長豐gamma@livemail.tw
 
-张楟颍mindaiworks@gmail.com
+張楟潁mindaiworks@gmail.com
 
 <p align="center">
   <a href="README.md">English</a> ｜ 
   <a href="https://github.com/mindaiworks/Paper">📖 Mind AI📖</a>
-  <a href="https://github.com/mindaiworks/Ontypology">📖本形学　Ontypology</a>
+  <a href="https://github.com/mindaiworks/Ontypology">📖本形學　Ontypology</a>
 </p>
